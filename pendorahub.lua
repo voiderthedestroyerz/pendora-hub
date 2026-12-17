@@ -1551,3 +1551,19 @@ FEE:NewButton(
        loadstring(game:HttpGet("https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source"))()
     end
 )
+
+FEE:NewButton(
+    "H.A.S.E Audio player",
+    "Hide and seek extreme audio player",
+    function()
+        loadstring(game:HttpGet("https://pastebin.com/raw/VxTep7jR"))()
+    end
+)
+
+FEE:NewButton(
+    "FE Audio controller GUI",
+    "Doesn't work on all games",
+    function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/voiderthedestroyerz/voiderz-scripts/refs/heads/main/scripts/FE_Audio_Controller_GUI.txt"))()
+    end
+)
