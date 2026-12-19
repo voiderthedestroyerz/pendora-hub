@@ -26,7 +26,8 @@ MainSection:NewLabel("By using anything here you")
 MainSection:NewLabel("agree that u use")
 MainSection:NewLabel("everything at your own risk and responsibility.")
 MainSection:NewLabel("created by @voiderthedestroyer")
-MainSection:NewLabel("Discord server: dsc.gg/scritersstudio")
+MainSection:NewLabel("Discord server: dsc.gg/scriptersstudio")
+MainSection:NewLabel("Neko sciript by Pandora")
 
 NsfwSection:NewButton(
     "Neko V6(R6)",
