@@ -661,7 +661,7 @@ local Window = Library:CreateWindow({ Name = "Pendora Hub" })
 local Main    = Window:CreateTab("Main")
 local Scripts = Window:CreateTab("Scripts")
 local FE      = Window:CreateTab("FE")
-local NSFW    = Window:CreateTab("NSFW")   -- kept, but EMPTY (0 scripts)
+local NSFW    = Window:CreateTab("NSFW")   
 
 -- ============================================================
 -- MAIN / DISCLAIMER
@@ -671,13 +671,6 @@ Main:CreateLabel("By using any of these u can get banned!")
 Main:CreateLabel("Credits to @voiderthedestroyer")
 Main:CreateLabel("Credits to @pandora.lol")
 Main:CreateLabel("Neko scripts by pandora.lol")
-
--- ============================================================
--- NSFW TAB
--- ============================================================
--- Intentionally left with 0 scripts.
--- Tab kept so the UI layout is unchanged.
--- (No buttons, no loadstrings, no functions added here.)
 
 -- ============================================================
 -- SCRIPTS TAB
@@ -1658,3 +1651,31 @@ NSFW:CreateButton({
         loadstring(game:HttpGet("https://raw.githubusercontent.com/Icalock/Server/refs/heads/main/Grab%20V4.txt", true))()
     end
 })
+
+Scripts:CreateButton({
+		Name = "RG-X",
+		Callback = function()
+			loadstring(game:HttpGet("https://raw.githubusercontent.com/voiderthedestroyerz/RG-X/refs/heads/main/RG-X-Launcher.lua"))()
+		end
+	})
+
+Scripts:CreateButton({
+		Name = "Roblox Scripts(client-sided)",
+		Callback = function()
+			loadstring(game:HttpGet("https://raw.githubusercontent.com/voiderthedestroyerz/Scripts-archive/refs/heads/main/robloxscripts.lua"))()
+		end
+	})
+
+Scripts:CreateButton({
+		Name = "Phantom Eye(gives game data)",
+		Callback = function()
+			loadstring(game:HttpGet("https://pastefy.app/PtTvvcrx/raw"))()
+		end
+	})
+
+Scripts:CreateButton({
+		Name = "RBLX-Console",
+		Callback = function()
+			loadstring(game:HttpGet("https://raw.githubusercontent.com/voiderthedestroyerz/Scripts-archive/refs/heads/main/rblx-console.lua"))()
+		end
+	})
